@@ -20,7 +20,7 @@ li{
 }
 li:hover{
     color: white;
-    corser:
+    cursor:pointer;
 }
 input{
     width:750px;
